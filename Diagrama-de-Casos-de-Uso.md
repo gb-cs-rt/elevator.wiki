@@ -6,8 +6,7 @@
 | RF02, RF03 | UC-02: Gerenciar Usuários |
 | RF04 | UC-03: Registrar Logs de Comando |
 | RF05 | UC-04: Chamar Elevador |
-| RF06 | UC-05: Configurar Elevadores para Unidades |
-| RF07 | UC-06: Dividir Serviço em Unidades com Mais de 20 Andares |
+| RF06, RF07 | UC-05: Configurar Elevadores para Unidades |
 | RF08 | UC-07: Configurar Acesso VIP com Reconhecimento Facial |
 | RF09 | UC-08: Exibir Andar Atual e Andares de Parada |
 | RF10 | UC-09: Exibir Indicadores Externos |
