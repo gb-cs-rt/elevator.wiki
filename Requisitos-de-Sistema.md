@@ -9,7 +9,7 @@
 ## Módulo de Chamadas de Elevador
 | ID  | Descrição do Requisito |
 | ------------- | ------------- |
-| RF05 | O sistema deve permitir que os usuários chamem os elevadores através de uma botoeira externa, selecionando o andar desejado |
+| RF05 | O sistema deve permitir que os usuários chamem os elevadores através de uma botoeira externa |
 | RF06 | O sistema deve exibir no lado externo de cada elevador um indicador de sentido (subindo ou descendo) e do andar em que ele está |
 
 ## Módulo de Configuração de Unidades
@@ -34,4 +34,4 @@
 | ID  | Descrição do Requisito |
 | ------------- | ------------- |
 | RF11 | O sistema deve responder a emergências direcionando o elevador ao andar mais próximo, abrindo as portas para que os passageiros saiam, fechando as portas em seguida e permanecendo parado <br><br> _obs: unificação dos requisitos 10 e 11 (lista original), pois o requisito 11 descreve os elementos que devem constar no requisito 10_|
-| RF13 | O sistema deve controlar a carga máxima dos elevadores e emitir um aviso, parando a operação caso a capacidade seja excedida |
+| RF13 | O sistema deve controlar a carga máxima dos elevadores e emitir um aviso |
