@@ -1,4 +1,5 @@
-## Módulo de Controle de Elevadores
+## Requisitos Funcionais
+
 | ID  | Descrição do Requisito |
 | ------------- | ------------- |
 | RF01 | O sistema deve realizar todo o controle dos elevadores a partir de uma sala de comando centralizada |
@@ -15,3 +16,10 @@
 | RF12 | O sistema deve direcionar o elevador ao andar mais próximo em outras emergências, permitindo evacuação |
 | RF13 | O sistema deve emitir um aviso e parar a operação caso a capacidade máxima de carga seja excedida |
 | RF14 | O sistema deve exibir a data e hora do último login dos usuários controladores |
+
+### Requisitos Não Funcionais - VERIFICAR SE FAZ SENTIDO 
+| RNF01 | O sistema deve implementar controle de acesso seguro e registrar todas as ações de comando em logs auditáveis. |
+| RNF02 | O sistema deve ser configurável para adaptar a quantidade de elevadores conforme a necessidade de cada unidade e ajustar o serviço para unidades com mais de 20 andares. |
+| RNF03 | O sistema deve integrar tecnologia de reconhecimento facial para controlar o acesso a andares VIP. |
+| RNF04 | O sistema deve responder rapidamente a situações de emergência, aplicando as ações específicas definidas para cada tipo de evento. |
+
