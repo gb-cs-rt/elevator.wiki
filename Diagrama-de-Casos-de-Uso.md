@@ -6,6 +6,6 @@
 | RF05, RF06 | UC-02: Chamar elevador |
 | RF07, RF08 | UC-03: Configurar unidades e divisões de serviço dos elevadores |
 | RF09 | UC-04: Controlar acesso VIP |
-| RF10 | UC-05: Exibir informações no display interno do elevador |
+| RF10 | UC-05: Visualizar informações no display interno |
 | RF11, RF12, RF13 | UC-06: Gerenciar segurança e emergências |
 
