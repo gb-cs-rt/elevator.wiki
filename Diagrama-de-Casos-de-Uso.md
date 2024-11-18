@@ -1,3 +1,14 @@
+## Tabela de Rastreabilidade do Módulo de Cadastro e Gerenciamento de Usuários
+
+| Requisito(s)  | Caso(s) de Uso |
+| ------------- | ------------- |
+| RF01, RF02 | UC-01: Cadastrar usuário |
+| RF01, RF03 | UC-02: Promover usuário |
+| RF04 | UC-03: Editar lista de acesso |
+| RF05 | UC-04:  |
+
+
+
 ## Tabela de Rastreabilidade do Sistema de Controle de Elevadores
 
 | Requisito(s)  | Caso(s) de Uso |
