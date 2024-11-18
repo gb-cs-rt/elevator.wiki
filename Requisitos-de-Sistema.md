@@ -7,7 +7,7 @@
 | RF04 | O usuário "dono de andar" deve poder modificar a lista de usuários que terão acesso ao seu andar. |
 | RF05 | O sistema deve possibilitar que o acesso ao controle seja individualizado, com permissões gerenciadas pelo Usuário master |
 
-> _obs: existe a necessidade de cadastro de todos os usuários (usuário comum), devido à lógica de promoção de usuários e criação de listas de acesso aos andares.
+> _obs: existe a necessidade de cadastro de todos os usuários (usuário comum), devido à lógica de promoção de usuários e criação de listas de acesso aos andares._
 
 ## Módulo de Controle
 | ID  | Descrição do Requisito |
