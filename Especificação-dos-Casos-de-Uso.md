@@ -129,4 +129,3 @@
 | Fluxo Principal  | 1. O sistema exibe o andar atual no display interno ou indicador externo. |
 | Fluxo Alternativo | Não se aplica. |
 | Fluxo de Exceção | Não se aplica. |
-
