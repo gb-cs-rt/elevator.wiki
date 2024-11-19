@@ -17,8 +17,8 @@
 | Pré-condição     | Usuário Admin ou Usuário Master deve estar autenticado no sistema e possuir permissões de promoção. |
 | Pós-condição     | O usuário promovido terá seu nível de privilégio atualizado no sistema. |
 | Fluxo Principal  | 1. O ator seleciona o usuário a ser promovido.<br>2. O sistema exibe as opções de promoção disponíveis conforme o nível do ator.<br>3. O ator seleciona o novo nível de privilégio e, se aplicável, atribui um andar para usuários "dono de andar".<br>4. O sistema valida a solicitação.<br>5. O sistema atualiza os privilégios do usuário.<br>6. O sistema confirma a promoção ao ator. |
-| Fluxo Alternativo | 3a. Se o ator não tem permissão para a promoção desejada:<br>3a.1. O sistema exibe mensagem de erro.<br>3a.2. O processo é interrompido. |
-| Fluxo de Exceção | 4a. Se a validação falhar (e.g., usuário não encontrado ou nível inválido):<br>4a.1. O sistema informa o erro.<br>4a.2. O processo de promoção é interrompido. |
+| Fluxo Alternativo | 3a. Se o ator não tem permissão para a promoção desejada:<br>3b. O sistema exibe mensagem de erro.<br>3c. O processo é interrompido. |
+| Fluxo de Exceção | 4a. Se a validação falhar (e.g., usuário não encontrado ou nível inválido):<br>4b. O sistema informa o erro.<br>4c. O processo de promoção é interrompido. |
 ***
 ### UC-03 Logar-se
 | Identificação    | UC-03 Logar-se |
@@ -28,8 +28,8 @@
 | Pré-condição     | O usuário deve possuir um cadastro válido no sistema. |
 | Pós-condição     | O usuário estará autenticado e terá acesso às funcionalidades permitidas de acordo com seu nível de privilégio. |
 | Fluxo Principal  | 1. O ator acessa a interface de login.<br>2. O sistema solicita as credenciais (e.g., usuário e senha).<br>3. O ator insere as credenciais e confirma.<br>4. O sistema valida as credenciais.<br>5. O sistema permite o acesso ao usuário, registrando data e hora do último login. |
-| Fluxo Alternativo | 3a. Se as credenciais estão ausentes ou incompletas:<br>3a.1. O sistema exibe mensagem de erro e solicita correção.<br>3a.2. Retorna ao passo 2. |
-| Fluxo de Exceção | 4a. Se as credenciais são inválidas:<br>4a.1. O sistema informa o erro ao usuário.<br>4a.2. O acesso é negado e retorna ao passo 2. |
+| Fluxo Alternativo | 3a. Se as credenciais estão ausentes ou incompletas:<br>3b. O sistema exibe mensagem de erro e solicita correção.<br>3c. Retorna ao passo 2. |
+| Fluxo de Exceção | 4a. Se as credenciais são inválidas:<br>4b. O sistema informa o erro ao usuário.<br>4c. O acesso é negado e retorna ao passo 2. |
 ***
 ### UC-04 Configurar Distribuição dos Elevadores
 | Identificação    | UC-04 Configurar Distribuição dos Elevadores |
@@ -39,8 +39,8 @@
 | Pré-condição     | O ator deve estar autenticado como Usuário Admin ou Usuário Master. |
 | Pós-condição     | A configuração de distribuição dos elevadores será salva e aplicada no sistema. |
 | Fluxo Principal  | 1. O ator acessa a interface de configuração.<br>2. O sistema exibe as opções para definir quantidade de elevadores e distribuição por andares.<br>3. O ator faz as configurações desejadas.<br>4. O sistema valida as configurações.<br>5. O sistema salva as configurações e aplica as mudanças. |
-| Fluxo Alternativo | 3a. Se as configurações inseridas são inconsistentes:<br>3a.1. O sistema informa o erro e solicita ajuste.<br>3a.2. Retorna ao passo 2. |
-| Fluxo de Exceção | 4a. Se a validação das configurações falhar:<br>4a.1. O sistema exibe mensagem de erro.<br>4a.2. O processo é interrompido. |
+| Fluxo Alternativo | 3a. Se as configurações inseridas são inconsistentes:<br>3b. O sistema informa o erro e solicita ajuste.<br>3c. Retorna ao passo 2. |
+| Fluxo de Exceção | 4a. Se a validação das configurações falhar:<br>4b. O sistema exibe mensagem de erro.<br>4c. O processo é interrompido. |
 ***
 ### UC-05 Configurar Lista de Acesso a Andar VIP
 | Identificação    | UC-05 Configurar Lista de Acesso a Andar VIP |
@@ -50,8 +50,8 @@
 | Pré-condição     | O usuário deve estar autenticado como "dono de andar". |
 | Pós-condição     | A lista de acesso ao andar será atualizada e salva no sistema. |
 | Fluxo Principal  | 1. O ator acessa a interface de configuração da lista de acesso.<br>2. O sistema exibe a lista de usuários atuais com acesso.<br>3. O ator adiciona ou remove usuários conforme necessário.<br>4. O sistema valida as mudanças.<br>5. O sistema salva as alterações na lista. |
-| Fluxo Alternativo | 3a. Se o usuário não é encontrado:<br>3a.1. O sistema informa o erro.<br>3a.2. Retorna ao passo 2. |
-| Fluxo de Exceção | 4a. Se a validação falhar (e.g., usuário já com permissão):<br>4a.1. O sistema informa o erro.<br>4a.2. O processo é interrompido. |
+| Fluxo Alternativo | 3a. Se o usuário não é encontrado:<br>3b. O sistema informa o erro.<br>3c. Retorna ao passo 2. |
+| Fluxo de Exceção | 4a. Se a validação falhar (e.g., usuário já com permissão):<br>4b. O sistema informa o erro.<br>4c. O processo é interrompido. |
 ***
 ### UC-06 Ativar Procedimento de Emergência Geral
 | Identificação    | UC-06 Ativar Procedimento de Emergência Geral |
@@ -88,7 +88,7 @@
 | Pré-condição     | O sistema deve estar operacional. |
 | Pós-condição     | O elevador será chamado para o andar solicitado. |
 | Fluxo Principal  | 1. O ator pressiona a botoeira de chamada.<br>2. O sistema processa a solicitação.<br>3. O sistema direciona o elevador ao andar solicitado. |
-| Fluxo Alternativo | 3a. Se o andar solicitado for VIP:<br>3a.1. O sistema solicita reconhecimento facial.<br>3a.2. O sistema valida o acesso.<br>3a.3. Se autorizado, retorna ao passo 3. Se não autorizado, a solicitação é negada. |
+| Fluxo Alternativo | 3a. Se o andar solicitado for VIP:<br>3b. O sistema solicita reconhecimento facial.<br>3c. O sistema valida o acesso.<br>3d. Se autorizado, retorna ao passo 3. Se não autorizado, a solicitação é negada. |
 ***
 ### UC-10 Visualizar Sentido do Elevador
 | Identificação    | UC-10 Visualizar Sentido do Elevador |
