@@ -20,7 +20,7 @@
 | RF11 | O sistema deve possibilitar a configuração de unidades com mais de 20 andares para dividir o serviço entre diferentes elevadores |
 | RF12 | O sistema deve responder à emergências de categoria geral direcionando o elevador ao andar mais próximo, abrindo as portas para que os passageiros saiam, fechando as portas ao identificar que o elevador está vazio e permanecer parado.|
 | RF13 | O sistema deve responder à emergência de incêndio, especificamente, direcionando o elevador ao andar térreo, abrindo as portas para que os passageiros saiam, e permanecer parado com as portas abertas. |
-| RF14 | O sistema deve controlar a carga máxima dos elevadores e emitir um aviso. |
+| RF14 | O sistema deve interromper a operação em caso de excesso de carga e emitir um aviso. |
 
 ## Módulo de Chamadas 
 | ID  | Descrição do Requisito |
