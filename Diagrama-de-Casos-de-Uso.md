@@ -8,17 +8,17 @@
 ## Tabela de Rastreabilidade do Módulo de Controle
 | Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
-| RF05, RF06, RF07, RF09 | Logar-se |
-| RF05, RF06, RF10, RF11 | Configurar Distribuição dos Elevadores |
-| RF05, RF06, RF08 | Configurar Lista de Acesso a Andar VIP |
-| RF12 | Ativar Procedimento de Emergência Geral |
-| RF13 | Ativar Procedimento em Caso de Incêndio |
-| RF14 | Ativar Procedimento de Excesso de Carga Máxima |
+| RF05, RF06, RF07, RF09 | UC-03: Logar-se |
+| RF05, RF06, RF10, RF11 | UC-04: Configurar Distribuição dos Elevadores |
+| RF05, RF06, RF08 | UC-05: Configurar Lista de Acesso a Andar VIP |
+| RF12 | UC-06: Ativar Procedimento de Emergência Geral |
+| RF13 | UC-07: Ativar Procedimento em Caso de Incêndio |
+| RF14 | UC-08: Ativar Procedimento de Excesso de Carga Máxima |
 
 ## Tabela de Rastreabilidade do Módulo de Chamadas
 | Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
-| RF15, RF17 | Chamar Elevador |
-| RF16 | Visualizar Sentido do Elevador |
-| RF18 | Visualizar Próximas Paradas |
-| RF16, RF18 | Visualizar Andar Atual |
+| RF15, RF17 | UC-09: Chamar Elevador |
+| RF16 | UC-10: Visualizar Sentido do Elevador |
+| RF18 | UC-11: Visualizar Próximas Paradas |
+| RF16, RF18 | UC-12: Visualizar Andar Atual |
