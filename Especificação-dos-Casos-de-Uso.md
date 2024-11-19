@@ -31,8 +31,19 @@
 | Fluxo Alternativo | 3a. Se as credenciais estão ausentes ou incompletas:<br>3b. O sistema exibe mensagem de erro e solicita correção.<br>3c. Retorna ao passo 2. |
 | Fluxo de Exceção | 4a. Se as credenciais são inválidas:<br>4b. O sistema informa o erro ao usuário.<br>4c. O acesso é negado e retorna ao passo 2. |
 ***
-### UC-04 Configurar Distribuição dos Elevadores
-| Identificação    | UC-04 Configurar Distribuição dos Elevadores |
+### UC-04 Configurar Quantidade de Andares
+| Identificação    | UC-04 Configurar Quantidade de Andares |
+| ---------------- | -------------------- |
+| Função           | Permitir a configuração da quantidade de andares que serão atendidos pelos elevadores no sistema. |
+| Atores           | Usuário Admin, Usuário Master |
+| Pré-condição     | O ator deve estar autenticado como Usuário Admin ou Usuário Master. |
+| Pós-condição     | A configuração do número de andares será salva e aplicada no sistema. |
+| Fluxo Principal  | 1. O ator acessa a interface de configuração de andares.<br>2. O sistema exibe as opções para definir o número de andares.<br>3. O ator insere o valor desejado para a quantidade de andares.<br>4. O sistema valida a entrada.<br>5. O sistema salva a configuração e aplica a mudança. |
+| Fluxo Alternativo | 3a. Se o valor inserido for inválido (e.g., número negativo ou acima da capacidade):<br>3a.1. O sistema informa o erro e solicita correção.<br>3a.2. Retorna ao passo 2. |
+| Fluxo de Exceção | 4a. Se a validação falhar por inconsistência de dados:<br>4a.1. O sistema exibe mensagem de erro.<br>4a.2. O processo é interrompido. |
+***
+### UC-05 Configurar Distribuição dos Elevadores
+| Identificação    | UC-05 Configurar Distribuição dos Elevadores |
 | ---------------- | -------------------- |
 | Função           | Permitir a configuração da quantidade de elevadores e distribuição dos mesmos para os andares. |
 | Atores           | Usuário Admin, Usuário Master |
@@ -42,8 +53,8 @@
 | Fluxo Alternativo | 3a. Se as configurações inseridas são inconsistentes:<br>3b. O sistema informa o erro e solicita ajuste.<br>3c. Retorna ao passo 2. |
 | Fluxo de Exceção | 4a. Se a validação das configurações falhar:<br>4b. O sistema exibe mensagem de erro.<br>4c. O processo é interrompido. |
 ***
-### UC-05 Configurar Lista de Acesso a Andar VIP
-| Identificação    | UC-05 Configurar Lista de Acesso a Andar VIP |
+### UC-06 Configurar Lista de Acesso a Andar VIP
+| Identificação    | UC-06 Configurar Lista de Acesso a Andar VIP |
 | ---------------- | -------------------- |
 | Função           | Permitir que o usuário "dono de andar" configure a lista de usuários com acesso ao seu andar. |
 | Atores           | Usuário "dono de andar" |
@@ -53,8 +64,8 @@
 | Fluxo Alternativo | 3a. Se o usuário não é encontrado:<br>3b. O sistema informa o erro.<br>3c. Retorna ao passo 2. |
 | Fluxo de Exceção | 4a. Se a validação falhar (e.g., usuário já com permissão):<br>4b. O sistema informa o erro.<br>4c. O processo é interrompido. |
 ***
-### UC-06 Ativar Procedimento de Emergência Geral
-| Identificação    | UC-06 Ativar Procedimento de Emergência Geral |
+### UC-07 Ativar Procedimento de Emergência Geral
+| Identificação    | UC-07 Ativar Procedimento de Emergência Geral |
 | ---------------- | -------------------- |
 | Função           | Responder a uma emergência geral direcionando o elevador ao andar mais próximo e abrindo as portas. |
 | Atores           | Sistema/Alarme de Emergência |
@@ -64,8 +75,8 @@
 | Fluxo Alternativo | Não se aplica. |
 | Fluxo de Exceção | Não se aplica. |
 ***
-### UC-07 Ativar Procedimento em Caso de Incêndio
-| Identificação    | UC-07 Ativar Procedimento em Caso de Incêndio |
+### UC-08 Ativar Procedimento em Caso de Incêndio
+| Identificação    | UC-08 Ativar Procedimento em Caso de Incêndio |
 | ---------------- | -------------------- |
 | Função           | Responder a um incêndio direcionando os elevadores ao andar térreo com as portas abertas. |
 | Atores           | Sistema/Alarme de Incêndio |
@@ -75,8 +86,8 @@
 | Fluxo Alternativo | Não se aplica. |
 | Fluxo de Exceção | Não se aplica. |
 ***
-### UC-08 Ativar Procedimento de Excesso de Carga Máxima
-| Identificação    | UC-08 Ativar Procedimento de Excesso de Carga Máxima |
+### UC-09 Ativar Procedimento de Excesso de Carga Máxima
+| Identificação    | UC-09 Ativar Procedimento de Excesso de Carga Máxima |
 | ---------------- | -------------------- |
 | Função           | Interromper a operação do elevador em caso de excesso de carga. |
 | Atores           | Balança |
@@ -86,8 +97,8 @@
 | Fluxo Alternativo | Não se aplica. |
 | Fluxo de Exceção | Não se aplica. |
 ***
-### UC-09 Chamar Elevador
-| Identificação    | UC-09 Chamar Elevador |
+### UC-10 Chamar Elevador
+| Identificação    | UC-10 Chamar Elevador |
 | ---------------- | -------------------- |
 | Função           | Permitir que usuários chamem os elevadores através de botoeira externa. |
 | Atores           | Todos os usuários |
@@ -97,8 +108,8 @@
 | Fluxo Alternativo | 3a. Se o andar solicitado for VIP:<br>3b. O sistema solicita reconhecimento facial.<br>3c. O sistema valida o acesso.<br>3d. Se autorizado, retorna ao passo 3. Se não autorizado, a solicitação é negada. |
 | Fluxo de Exceção | Não se aplica. |
 ***
-### UC-10 Visualizar Sentido do Elevador
-| Identificação    | UC-10 Visualizar Sentido do Elevador |
+### UC-11 Visualizar Sentido do Elevador
+| Identificação    | UC-11 Visualizar Sentido do Elevador |
 | ---------------- | -------------------- |
 | Função           | Exibir o sentido de movimento e o andar atual do elevador. |
 | Atores           | Todos os usuários |
@@ -108,8 +119,8 @@
 | Fluxo Alternativo | Não se aplica. |
 | Fluxo de Exceção | Não se aplica. |
 ***
-### UC-11 Visualizar Próximas Paradas
-| Identificação    | UC-11 Visualizar Próximas Paradas |
+### UC-12 Visualizar Próximas Paradas
+| Identificação    | UC-12 Visualizar Próximas Paradas |
 | ---------------- | -------------------- |
 | Função           | Permitir que os usuários vejam as próximas paradas do elevador. |
 | Atores           | Todos os usuários |
@@ -119,8 +130,8 @@
 | Fluxo Alternativo | Não se aplica. |
 | Fluxo de Exceção | Não se aplica. |
 ***
-### UC-12 Visualizar Andar Atual
-| Identificação    | UC-12 Visualizar Andar Atual |
+### UC-13 Visualizar Andar Atual
+| Identificação    | UC-13 Visualizar Andar Atual |
 | ---------------- | -------------------- |
 | Função           | Exibir o andar atual em que o elevador se encontra. |
 | Atores           | Todos os usuários |
