@@ -24,7 +24,7 @@
 | Identificação    | UC-03 Logar-se |
 | ---------------- | -------------------- |
 | Função           | Permitir o login de usuários com diferentes níveis de privilégio para acesso ao sistema de controle dos elevadores. |
-| Atores           | Usuário Comum, Usuário "dono de andar", Usuário Admin, Usuário Master |
+| Atores           | Usuário "dono de andar", Usuário Admin, Usuário Master |
 | Pré-condição     | O usuário deve possuir um cadastro válido no sistema. |
 | Pós-condição     | O usuário estará autenticado e terá acesso às funcionalidades permitidas de acordo com seu nível de privilégio. |
 | Fluxo Principal  | 1. O ator acessa a interface de login.<br>2. O sistema solicita as credenciais (e.g., usuário e senha).<br>3. O ator insere as credenciais e confirma.<br>4. O sistema valida as credenciais.<br>5. O sistema permite o acesso ao usuário, registrando data e hora do último login. |
