@@ -6,8 +6,8 @@
 | Pré-condição     | Usuário Admin ou Usuário Master deve estar autenticado no sistema. |
 | Pós-condição     | O usuário cadastrado terá um perfil ativo e registrado no sistema com suas permissões definidas. |
 | Fluxo Principal  | 1. O ator inicia o processo de cadastro.<br>2. O sistema solicita os dados básicos: nome, email e foto.<br>3. O ator preenche os campos necessários e confirma.<br>4. O sistema valida os dados.<br>5. O sistema registra o novo usuário.<br>6. O sistema confirma o cadastro ao ator. |
-| Fluxo Alternativo | 3a. Se os dados estão incompletos:<br>3a.1. O sistema exibe mensagem de erro e solicita correção dos campos obrigatórios.<br>3a.2. Retorna ao passo 3. |
-| Fluxo de Exceção | 4a. Se a validação dos dados falhar (e.g., email já registrado):<br>4a.1. O sistema informa o erro ao ator.<br>4a.2. O processo de cadastro é interrompido e retorna ao passo 3. |
+| Fluxo Alternativo | 3a. Se os dados estão incompletos:<br>3b. O sistema exibe mensagem de erro e solicita correção dos campos obrigatórios.<br>3c. Retorna ao passo 3. |
+| Fluxo de Exceção | 4a. Se a validação dos dados falhar (e.g., email já registrado):<br>4b. O sistema informa o erro ao ator.<br>4c. O processo de cadastro é interrompido e retorna ao passo 3. |
 ***
 ### UC-02 Promover Usuário
 | Identificação    | UC-02 Promover Usuário |
