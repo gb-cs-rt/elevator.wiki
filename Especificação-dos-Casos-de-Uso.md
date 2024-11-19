@@ -61,6 +61,8 @@
 | Pré-condição     | Uma situação de emergência deve ser detectada. |
 | Pós-condição     | Os elevadores estarão parados com as portas abertas em andares seguros. |
 | Fluxo Principal  | 1. O sistema detecta a emergência.<br>2. O sistema direciona os elevadores ao andar mais próximo.<br>3. O sistema abre as portas.<br>4. O sistema identifica quando os elevadores estão vazios.<br>5. O sistema fecha as portas e desativa os elevadores. |
+| Fluxo Alternativo | Não se aplica. |
+| Fluxo de Exceção | Não se aplica. |
 ***
 ### UC-07 Ativar Procedimento em Caso de Incêndio
 | Identificação    | UC-07 Ativar Procedimento em Caso de Incêndio |
@@ -70,6 +72,8 @@
 | Pré-condição     | Um alarme de incêndio deve ser acionado. |
 | Pós-condição     | Os elevadores estarão no andar térreo com as portas abertas. |
 | Fluxo Principal  | 1. O sistema detecta o alarme de incêndio.<br>2. O sistema direciona os elevadores ao andar térreo.<br>3. O sistema abre as portas.<br>4. Os elevadores permanecem parados com as portas abertas. |
+| Fluxo Alternativo | Não se aplica. |
+| Fluxo de Exceção | Não se aplica. |
 ***
 ### UC-08 Ativar Procedimento de Excesso de Carga Máxima
 | Identificação    | UC-08 Ativar Procedimento de Excesso de Carga Máxima |
@@ -79,6 +83,8 @@
 | Pré-condição     | Excesso de carga deve ser detectado. |
 | Pós-condição     | O elevador estará parado e o aviso de carga máxima será exibido. |
 | Fluxo Principal  | 1. O sistema detecta excesso de carga.<br>2. O sistema interrompe a operação do elevador.<br>3. O sistema exibe um aviso ao usuário. |
+| Fluxo Alternativo | Não se aplica. |
+| Fluxo de Exceção | Não se aplica. |
 ***
 ### UC-09 Chamar Elevador
 | Identificação    | UC-09 Chamar Elevador |
@@ -89,6 +95,7 @@
 | Pós-condição     | O elevador será chamado para o andar solicitado. |
 | Fluxo Principal  | 1. O ator pressiona a botoeira de chamada.<br>2. O sistema processa a solicitação.<br>3. O sistema direciona o elevador ao andar solicitado. |
 | Fluxo Alternativo | 3a. Se o andar solicitado for VIP:<br>3b. O sistema solicita reconhecimento facial.<br>3c. O sistema valida o acesso.<br>3d. Se autorizado, retorna ao passo 3. Se não autorizado, a solicitação é negada. |
+| Fluxo de Exceção | Não se aplica. |
 ***
 ### UC-10 Visualizar Sentido do Elevador
 | Identificação    | UC-10 Visualizar Sentido do Elevador |
@@ -98,6 +105,8 @@
 | Pré-condição     | O elevador deve estar em operação. |
 | Pós-condição     | O usuário visualizará as informações de direção e andar atual. |
 | Fluxo Principal  | 1. O sistema exibe o sentido (subindo/descendo) e o andar atual no indicador externo. |
+| Fluxo Alternativo | Não se aplica. |
+| Fluxo de Exceção | Não se aplica. |
 ***
 ### UC-11 Visualizar Próximas Paradas
 | Identificação    | UC-11 Visualizar Próximas Paradas |
@@ -107,6 +116,8 @@
 | Pré-condição     | O elevador deve estar em operação. |
 | Pós-condição     | O usuário visualizará os andares em que o elevador vai parar. |
 | Fluxo Principal  | 1. O sistema exibe a lista de próximas paradas no display interno. |
+| Fluxo Alternativo | Não se aplica. |
+| Fluxo de Exceção | Não se aplica. |
 ***
 ### UC-12 Visualizar Andar Atual
 | Identificação    | UC-12 Visualizar Andar Atual |
@@ -116,4 +127,6 @@
 | Pré-condição     | O elevador deve estar em operação. |
 | Pós-condição     | O usuário visualizará o andar atual. |
 | Fluxo Principal  | 1. O sistema exibe o andar atual no display interno ou indicador externo. |
+| Fluxo Alternativo | Não se aplica. |
+| Fluxo de Exceção | Não se aplica. |
 
