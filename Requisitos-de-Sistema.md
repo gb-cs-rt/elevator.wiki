@@ -4,17 +4,17 @@
 | RF01 | O sistema deve contemplar 4 tipos de usuários, cada um com diferentes níveis de permissão em sistema hierárquico: usuário Master, usuáro Admin, usuário "dono de andar" e o usuário comum. |
 | RF02 | O sistema deve permitir o cadastro de usuários comuns (dados e face). |
 | RF03 | O sistema deve permitir que um usuário com maior nível de privilégio promova outro usuário com menor nível de privilégio, somente até o nível correspondente. |
-| RF04 | O usuário "dono de andar" deve poder modificar a lista de usuários que terão acesso ao seu andar. |
-| RF05 | O sistema deve possibilitar que o acesso ao controle seja individualizado, com permissões gerenciadas pelo Usuário master. |
+| RF04 | O sistema deve possibilitar que o acesso ao controle seja individualizado, com permissões gerenciadas pelo Usuário master. |
 
 > _obs: existe a necessidade de cadastro de todos os usuários (usuário comum), devido à lógica de promoção de usuários e criação de listas de acesso aos andares._
 
 ## Módulo de Controle
 | ID  | Descrição do Requisito |
 | ------------- | ------------- |
-| RF06 | O sistema deve permitir que todo o controle dos elevadores seja realizado a partir de uma sala de comando centralizada. |
-| RF07 | O sistema deve registrar todas as ações de comando de controle em logs auditáveis. |
-| RF08 | O sistema deve permitir o login de usuários "dono de andar", administradores e usuários Master no sistema de controle. |
+| RF05 | O sistema deve permitir que todo o controle dos elevadores seja realizado a partir de uma sala de comando centralizada. |
+| RF06 | O sistema deve registrar todas as ações de comando de controle em logs auditáveis. |
+| RF07 | O sistema deve permitir o login de usuários "dono de andar", administradores e usuários Master no sistema de controle. |
+| RF08 | O usuário "dono de andar" deve poder modificar a lista de usuários que terão acesso ao seu andar. |
 | RF09 | O sistema deve exibir a data e hora do último login dos usuários controladores. |
 | RF10 | O sistema deve permitir a configuração da quantidade de elevadores em cada unidade da rede. |
 | RF11 | O sistema deve possibilitar a configuração de unidades com mais de 20 andares para dividir o serviço entre diferentes elevadores |
