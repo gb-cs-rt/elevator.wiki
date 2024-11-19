@@ -9,7 +9,7 @@
 | RF01, RF03, RF04 | UC-02: Promover usuário |
 ***
 ## Diagrama de Casos de Uso do Módulo de Controle
-![uc_controle](https://github.com/gb-cs-rt/elevator/blob/main/diagrama_casos_de_uso/uc_modulo_controle.drawio)
+![uc_controle](https://github.com/gb-cs-rt/elevator/blob/main/diagrama_casos_de_uso/uc_modulo_controle.png)
 
 ### Tabela de Rastreabilidade do Módulo de Controle
 | Requisito(s)  | Caso(s) de Uso |
