@@ -17,7 +17,7 @@
 | RF08 | O usuário "dono de andar" deve poder modificar a lista de usuários que terão acesso ao seu andar. |
 | RF09 | O sistema deve exibir a data e hora do último login dos usuários controladores. |
 | RF10 | O sistema deve permitir a configuração da quantidade de elevadores em cada unidade da rede. |
-| RF11 | O sistema deve possibilitar a configuração da distribuição dos andares para para dividir o serviço entre diferentes elevadores.<br><br>_obs: removeu-se a limitação desta funcionalidade, que nos requisitos originais se aplicava somente à hotéis com mais de 20 andares. Decidiu-se em tornar a distribuição flexível e personalizável de acordo com o desejo do cliente, já que a complexidade de implementação é a mesma. |
+| RF11 | O sistema deve possibilitar a configuração da distribuição dos andares para para dividir o serviço entre diferentes elevadores.<br><br>_obs: removeu-se a limitação desta funcionalidade, que nos requisitos originais se aplicava somente à hotéis com mais de 20 andares. Decidiu-se em tornar a distribuição flexível e personalizável de acordo com o desejo do cliente, já que a complexidade de implementação é a mesma._ |
 | RF12 | O sistema deve responder à emergências de categoria geral direcionando o elevador ao andar mais próximo, abrindo as portas para que os passageiros saiam, fechando as portas ao identificar que o elevador está vazio e permanecer parado.|
 | RF13 | O sistema deve responder à emergência de incêndio, especificamente, direcionando o elevador ao andar térreo, abrindo as portas para que os passageiros saiam, e permanecer parado com as portas abertas. |
 | RF14 | O sistema deve interromper a operação em caso de excesso de carga e emitir um aviso. |
