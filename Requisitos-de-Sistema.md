@@ -6,7 +6,7 @@
 | RF03 | O sistema deve permitir que um usuário com maior nível de privilégio promova outro usuário com menor nível de privilégio, somente até o nível correspondente. |
 | RF04 | O sistema deve possibilitar que o acesso ao controle seja individualizado, com permissões gerenciadas pelo Usuário master. |
 
-> _obs: existe a necessidade de cadastro de todos os usuários (usuário comum), devido à lógica de promoção de usuários e criação de listas de acesso aos andares._
+> _obs: definiu-se a necessidade de cadastro de todos os usuários (usuário comum), devido à lógica de promoção de usuários e criação de listas de acesso aos andares._
 
 ## Módulo de Controle
 | ID  | Descrição do Requisito |
