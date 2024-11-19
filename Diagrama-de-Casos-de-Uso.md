@@ -2,21 +2,23 @@
 
 | Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
-| RF01, RF02 | UC-01: Cadastrar usuário |
-| RF01, RF03 | UC-02: Promover usuário |
-| RF04 | UC-03: Editar lista de acesso |
-| RF05 | UC-04:  |
+| RF01, RF02, RF04 | UC-01: Cadastrar usuário |
+| RF01, RF03, RF04 | UC-02: Promover usuário |
 
-
-
-## Tabela de Rastreabilidade do Sistema de Controle de Elevadores
-
+## Tabela de Rastreabilidade do Módulo de Controle
 | Requisito(s)  | Caso(s) de Uso |
 | ------------- | ------------- |
-| RF01, RF02, RF03, RF04 | UC-01: Controlar Elevadores pela Sala de Comando |
-| RF05, RF06 | UC-02: Chamar elevador |
-| RF07, RF08 | UC-03: Configurar unidades e divisões de serviço dos elevadores |
-| RF09 | UC-04: Controlar acesso VIP |
-| RF10 | UC-05: Visualizar informações no display interno |
-| RF11, RF12, RF13 | UC-06: Gerenciar segurança e emergências |
+| RF05, RF06, RF07, RF09 | Logar-se |
+| RF05, RF06, RF10, RF11 | Configurar Distribuição dos Elevadores |
+| RF05, RF06, RF08 | Configurar Lista de Acesso a Andar VIP |
+| RF12 | Ativar Procedimento de Emergência Geral |
+| RF13 | Ativar Procedimento em Caso de Incêndio |
+| RF14 | Ativar Procedimento de Excesso de Carga Máxima |
 
+## Tabela de Rastreabilidade do Módulo de Chamadas
+| Requisito(s)  | Caso(s) de Uso |
+| ------------- | ------------- |
+| RF15, RF17 | Chamar Elevador |
+| RF16 | Visualizar Sentido do Elevador |
+| RF18 | Visualizar Próximas Paradas |
+| RF16, RF18 | Visualizar Andar Atual |
