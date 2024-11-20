@@ -39,7 +39,7 @@
 | Pré-condição     | O ator deve estar autenticado como Usuário Admin ou Usuário Master. |
 | Pós-condição     | A configuração do número de elevadores será salva e aplicada no sistema. |
 | Fluxo Principal  | 1. O ator acessa a interface de configuração de elevadores.<br>2. O sistema exibe as opções para definir o número de elevadores.<br>3. O ator insere o valor desejado para a quantidade de elevadores.<br>4. O sistema valida a entrada.<br>5. O sistema salva a configuração e aplica a mudança. |
-| Fluxo Alternativo | 3a. Se o valor inserido for inválido (e.g., número negativo):<br>3a.1. O sistema informa o erro e solicita correção.<br>3a.2. Retorna ao passo 2. |
+| Fluxo Alternativo | 3a. Se o valor inserido for inválido (e.g., número negativo):<br>3b. O sistema informa o erro e solicita correção.<br>3c. Retorna ao passo 2. |
 | Fluxo de Exceção | 4a. Se a validação falhar por inconsistência de dados:<br>4a.1. O sistema exibe mensagem de erro.<br>4a.2. O processo é interrompido. |
 ***
 ### UC-05 Configurar Distribuição dos Elevadores
