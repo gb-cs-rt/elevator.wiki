@@ -8,7 +8,7 @@
 | **2**    | Configurações que interferem diretamente na funcionalidade essencial do sistema de elevadores (distribuição por andares, quantidade de elevadores, login, cadastro de usuários, promoção, nível de permissão, etc). |
 | **3**    | Lida com funcionalidades de segurança, procedimentos de emergência e leitura de sensores em tempo real.                                                                           |
 
-#### Métricas Orientadas à Quantidade de Atores
+#### Métricas Orientadas à Prioridade do Ator
 
 | **Peso** | **Descrição**                                                                                       |
 |----------|-----------------------------------------------------------------------------------------------------|
