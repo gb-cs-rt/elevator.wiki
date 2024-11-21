@@ -1,0 +1,2 @@
+### Para visualizar a imagem com maior resolução, [clique aqui!](https://raw.githubusercontent.com/gb-cs-rt/elevator/refs/heads/main/diagrama_implantacao_componentes/diagrama_implantacao_componentes.png)
+![DIC](https://raw.githubusercontent.com/gb-cs-rt/elevator/refs/heads/main/diagrama_implantacao_componentes/diagrama_implantacao_componentes.png)
