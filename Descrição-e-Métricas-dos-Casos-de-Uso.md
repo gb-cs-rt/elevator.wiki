@@ -1,6 +1,6 @@
-### Descrição das Métricas
+## Descrição das Métricas
 
-#### Métricas Orientadas à Função
+### Métricas Orientadas à Função
 
 | **Peso** | **Descrição**                                                                                                                                                                      |
 |----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -8,7 +8,7 @@
 | **2**    | Configurações que interferem diretamente na funcionalidade essencial do sistema de elevadores (distribuição por andares, quantidade de elevadores, login, cadastro de usuários, promoção, nível de permissão, etc). |
 | **3**    | Lida com funcionalidades de segurança, procedimentos de emergência e leitura de sensores em tempo real.                                                                           |
 
-#### Métricas Orientadas à Prioridade do Ator
+### Métricas Orientadas à Prioridade do Ator
 
 | **Peso** | **Descrição**                                                                                       |
 |----------|-----------------------------------------------------------------------------------------------------|
@@ -19,9 +19,9 @@
 
 Obs: Complexidade é um fator de 1 a 10 que foi atribuído pelo líder de desenvolvimento.
 
-### Atribuição das Métricas
+## Atribuição das Métricas
 
-#### Módulo de Cadastro e Gerenciamento de Usuários
+### Módulo de Cadastro e Gerenciamento de Usuários
 | Identificação                       | Descrição                                                                                       | Peso Função | Peso Atores | Complexidade | Fator Calculado | Horas Estimadas |
 |-------------------------------------|-------------------------------------------------------------------------------------------------|-------------|-------------|--------------|-----------------|-----------------|
 | UC-01: Cadastrar Usuário            | Realiza o cadastro de novos usuários no sistema, incluindo coleta de dados e validação.         | 2           | 2           | 8            | 32              | 32              |
@@ -30,7 +30,7 @@ Obs: Complexidade é um fator de 1 a 10 que foi atribuído pelo líder de desenv
 
 ---
 
-#### Módulo de Controle
+### Módulo de Controle
 | Identificação                       | Descrição                                                                                       | Peso Função | Peso Atores | Complexidade | Fator Calculado | Horas Estimadas |
 |-------------------------------------|-------------------------------------------------------------------------------------------------|-------------|-------------|--------------|-----------------|-----------------|
 | UC-03: Logar-se                     | Valida as credenciais de usuários e inicia sua sessão no sistema.                               | 2           | 2           | 7            | 28              | 28              |
@@ -44,7 +44,7 @@ Obs: Complexidade é um fator de 1 a 10 que foi atribuído pelo líder de desenv
 
 ---
 
-#### Módulo de Chamadas
+### Módulo de Chamadas
 | Identificação                       | Descrição                                                                                       | Peso Função | Peso Atores | Complexidade | Fator Calculado | Horas Estimadas |
 |-------------------------------------|-------------------------------------------------------------------------------------------------|-------------|-------------|--------------|-----------------|-----------------|
 | UC-10: Chamar Elevador              | Permite que os usuários chamem os elevadores via botoeira externa.                              | 2           | 1           | 8            | 16              | 16              |
